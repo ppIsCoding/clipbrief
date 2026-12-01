@@ -1,4 +1,4 @@
-# Git 提交约定
+﻿# Git 提交约定
 
 > 仓库只由一个人统一提交（`ppIsCoding`），不再区分三个人各自的 author。
 > 分工体现在文档和完成记录里，提交历史保持单一作者，避免多人本地环境混用。
@@ -9,7 +9,7 @@
 
 ```powershell
 git config user.name "ppIsCoding"
-git config user.email "ppIsCoding@users.noreply.github.com"
+git config user.email "your-email@example.com"
 ```
 
 检查：
